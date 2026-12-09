@@ -40,7 +40,7 @@ media queries, relative units, transitions and keyframe animations.
 - `index.html`: main portfolio page
 - `style.css`: all styling
 - `about.html`, `cafe.html`, `clothing.html`: project pages
-- `ProfilePhoto.jpeg`: profile image
+- `profile.jpeg`: profile image
 
 ## Author
 Pratham Ravi, B.Tech CSE
