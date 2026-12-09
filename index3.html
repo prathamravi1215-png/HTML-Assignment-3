@@ -1,0 +1,171 @@
+<!--
+  Lab 3 : Responsive Portfolio using Flexbox, Grid, Media Queries & Animations
+  Page  : index.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratham Ravi - Personal Portfolio</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ================= HEADER (Flexbox) ================= -->
+    <header class="header">
+        <a href="#home" class="logo">Pratham<span>.</span></a>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ================= HERO (Flexbox) ================= -->
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I am</p>
+                <h1>Pratham Ravi</h1>
+                <h2 class="animated-role">Full Stack Developer</h2>
+                <p>
+                    I am a curious, positive and ambitious person who enjoys learning
+                    new things and exploring new ideas. I am currently learning different
+                    programming languages and building projects to improve my coding skills.
+                </p>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="profile.jpeg" alt="Profile photograph of Pratham Ravi">
+            </div>
+        </section>
+
+        <!-- ================= ABOUT ================= -->
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    My name is Pratham Ravi. I am a Computer Science Engineering student
+                    and I am interested in software development and modern technologies.
+                </p>
+                <p>
+                    I enjoy learning programming languages, developing projects and exploring
+                    areas such as Artificial Intelligence, Machine Learning and Web Development.
+                    I believe in improving myself every day and staying focused on my goals.
+                </p>
+            </div>
+        </section>
+
+        <!-- ================= SKILLS (Grid) ================= -->
+        <section id="skills" class="section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>HTML</h3>
+                    <p>Beginner</p>
+                </div>
+                <div class="card">
+                    <h3>CSS</h3>
+                    <p>Beginner</p>
+                </div>
+                <div class="card">
+                    <h3>JavaScript</h3>
+                    <p>Beginner</p>
+                </div>
+                <div class="card">
+                    <h3>Python</h3>
+                    <p>Beginner</p>
+                </div>
+                <div class="card">
+                    <h3>Java</h3>
+                    <p>Medium</p>
+                </div>
+                <div class="card">
+                    <h3>C / C++</h3>
+                    <p>Beginner</p>
+                </div>
+                <div class="card">
+                    <h3>Git &amp; GitHub</h3>
+                    <p>Beginner</p>
+                </div>
+                <div class="card">
+                    <h3>Responsive Design</h3>
+                    <p>Learning</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROJECTS (Grid) ================= -->
+        <section id="projects" class="section">
+            <h2 class="section-title">My Projects</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Cafe Website</h3>
+                    <p>A simple website that showcases the menu and services of a cafe, built with HTML and CSS.</p>
+                    <a href="cafe.html" target="_blank" class="btn btn-small">View Project</a>
+                </article>
+
+                <article class="card">
+                    <h3>Clothing Store Website</h3>
+                    <p>A clothing store website with product sections, built using HTML and CSS.</p>
+                    <a href="clothing.html" target="_blank" class="btn btn-small">View Project</a>
+                </article>
+
+                <article class="card">
+                    <h3>Personal Portfolio</h3>
+                    <p>This responsive portfolio built using semantic HTML, Flexbox, Grid and animations.</p>
+                    <a href="about.html" class="btn btn-small">View Project</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Contact Me</h2>
+
+            <form action="#" method="post" class="contact-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Enter your message" required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER (Flexbox) ================= -->
+    <footer class="footer">
+        <p>&copy; 2026 Pratham Ravi. All rights reserved.</p>
+        <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="https://github.com/prathamravi1215-png" target="_blank">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/pratham-ravi-4ba89b432/" target="_blank">LinkedIn</a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>
